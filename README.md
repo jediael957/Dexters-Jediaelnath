@@ -16,18 +16,6 @@ An ESP32-S3 powered wearable safety band designed for people of determination (v
 
 ---
 
-## 📖 Table of Contents
-1. [The Problem & Our Solution](#-the-problem--our-solution)
-2. [Key Features](#-key-features)
-3. [Hardware Architecture](#-hardware-architecture)
-4. [Software & Dual-Core Architecture](#-software--dual-core-architecture)
-5. [API Integrations](#-api-integrations)
-6. [Installation & Setup](#-installation--setup)
-7. [Usage & UI Guide](#-usage--ui-guide)
-8. [Future Roadmap](#-future-roadmap)
-
----
-
 ## 🎯 The Problem & Our Solution
 Independent navigation for the visually impaired often relies on tools (like white canes) that only detect immediate physical obstacles. They lack macro-awareness: *Where is the nearest police station? Is a severe storm approaching? Am I walking in the right direction?*
 
