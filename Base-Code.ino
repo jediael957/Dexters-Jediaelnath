@@ -23,8 +23,7 @@
 // =========================================================================
 const char* WIFI_SSID           = "Aegis_Hotspot_2G";
 const char* WIFI_PASS           = "AegisGuardian2026";
-const char* OPENWEATHER_API_KEY = "a9d8f7e6c5b4a3210fe98dc7ba654321"; 
-const char* SAFE_PLACES_API     = "https://api.overpass-api.de/api/interpreter"; 
+const char* OPENWEATHER_API_KEY = "a9d8f7e6c5b4a3210fe98dc7ba65868"; //revoked API key for public github upload.
 const char* AGORA_APP_ID        = "e4d3c2b1a09876543210abcdef987654";
 
 // Display Controller Object
